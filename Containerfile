@@ -4,7 +4,7 @@ COPY rust/pdftool_core ./rust/pdftool_core
 COPY scripts/build-wasm.sh ./scripts/build-wasm.sh
 RUN cargo install wasm-pack && ./scripts/build-wasm.sh
 
-FROM cgr.dev/chainguard/node:20 AS builder
+FROM cgr.dev/chainguard/node:latest AS builder
 WORKDIR /workspace
 ENV DENO_INSTALL=/opt/deno
 ENV PATH=${DENO_INSTALL}/bin:${PATH}
