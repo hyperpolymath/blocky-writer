@@ -16,5 +16,8 @@ permissions:
 
 jobs:
   mirror:
-    uses: hyperpolymath/standards/.github/workflows/mirror-reusable.yml@84355587cb2a1f86e6882de83514a32db2646e7a
+    # Switched off on purpose: this job pushes the code to other hosting sites.
+    # To turn it on, remove the next line.
+    if: false
+    uses: metadatastician/standards/.github/workflows/mirror-reusable.yml@4c4951a37b35d1b85ef854371c53e33df302bca8
     secrets: inherit
